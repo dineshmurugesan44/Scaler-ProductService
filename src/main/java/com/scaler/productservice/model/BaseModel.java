@@ -10,6 +10,7 @@ import java.util.Date;
 @Getter
 
 @Setter
+// checking branches in git
 
 //TO USE BASE MODEL BY CATEGORY AND PRODUCT USE THIS ANNOTATION.
 @MappedSuperclass
